@@ -28,6 +28,12 @@ Bluetooth is used to play with a phone nearby. Nothing goes to the developer.
 
 Cloudflare (server) and Google (Firebase notifications) process the data on servers worldwide, including in the United States.
 
+## Reports
+
+If you report a player, your ID, their ID, their name and the time are stored until the developer has dealt with it.
+
 ## Deleting your data and contact
 
-Send your online ID to the contact e-mail address shown on Google Play, and your data on the server is deleted. Do not post your ID publicly.
+In the app: Settings, then "Delete online account". This removes your ID and everything stored with it on the server.
+
+Without the app: send your online ID to the contact e-mail address shown on Google Play. Do not post your ID publicly.
