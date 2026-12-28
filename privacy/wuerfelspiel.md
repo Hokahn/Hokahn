@@ -30,4 +30,4 @@ Cloudflare (server) and Google (Firebase notifications) process the data on serv
 
 ## Deleting your data and contact
 
-Open an issue at <https://github.com/Hokahn/Hokahn/issues> with your online ID, and your data on the server is deleted.
+Send your online ID to the contact e-mail address shown on Google Play, and your data on the server is deleted. Do not post your ID publicly.

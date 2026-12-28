@@ -14,7 +14,7 @@ Your profile, saved matches and settings are stored on the phone. Uninstalling t
 
 ## Online play
 
-If you use online functions, the app sends to the developer's server (Cloudflare): a random online ID, the name you chose and your portrait, friend requests, invitations and game moves. Players you play with see them. Waiting messages are deleted after 60 days, IDs unused for 365 days are deleted.
+If you use online functions, the app sends to the developer's server (Cloudflare): a random online ID, the name you chose and your portrait, friend requests, invitations and game moves. Players you play with see them. Waiting messages are deleted after 60 days, IDs unused for 365 days are deleted. Online matches are deleted when they are over or abandoned.
 
 ## Notifications
 
@@ -30,4 +30,4 @@ Cloudflare (server) and Google (Firebase notifications) process the data on serv
 
 ## Deleting your data and contact
 
-Open an issue at <https://github.com/Hokahn/Hokahn/issues> with your online ID, and your data on the server is deleted.
+Send your online ID to the contact e-mail address shown on Google Play, and your data on the server is deleted. Do not post your ID publicly.
